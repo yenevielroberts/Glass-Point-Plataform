@@ -3,20 +3,28 @@
 Glass Point te ayuda a entender cómo juega tu equipo, combinar perfiles y tomar decisiones con criterio antes del partido.
 ![GlassPoint.png](GlassPoint.png)
 ## Demo
+Coming soon
 
 ## Funcionalidades principales
-1. Perfiles de juego (arquetipos)
+**1. Perfiles de juego (arquetipos)**
+   
 Cada jugadora tiene un rol: quién construye, quién acelera, quién ordena. GLASS POINT identifica estos perfiles y te enseña cómo encajan entre sí.
-2. Combinaciones
+
+**2. Combinaciones**
+
 Descubre qué parejas funcionan antes de verlas fallar en pista creando alineaciones y viendo su compatibilidad.
-3. Creación de convocatorias y partidos
+
+**3. Creación de convocatorias y partidos**
+
 Crea convocatorias y partidos a partir de las alineaciones escogidas
-4. Gestión global de la web
+
+**4. Gestión global de la web**
+
 Creación de nuevos clubs y asignación de roles
 
 ## Tecnologías utilizadas
 
-- Backend:
+**- Backend**
   
 NestJS
 
@@ -25,29 +33,33 @@ Jest
 TypeScript
 
 Docker
-- Front End
+
+**- Front End**
   
 React
 
 TypeScript
 
-- Base de datos
+**- Base de datos**
 
 Supabase
 
 PostgreSQL
 
 Prisma ORM
-- Autenticación
+
+**- Autenticación**
   
 JWT
 Cookies
-- Despliegue
+
+**- Despliegue**
   
 Render
 
 Vercel
-- Gestión del proyecto
+
+**- Gestión del proyecto**
   
 Trello
 
@@ -76,5 +88,5 @@ Primeramente, los conocimientos técnicos de las distintas herramientas utilizad
 ## Créditos
 Este proyecto fue un proyecto de innovación realizado con el Instituto Tecnológico de Barcelona y Alicia Vazquez.
 
-El objetivo de este repositorio es exclusivamente demostrativo. 
+**El objetivo de este repositorio es exclusivamente demostrativo.**
 
