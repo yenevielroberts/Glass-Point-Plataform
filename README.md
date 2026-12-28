@@ -1,7 +1,7 @@
-# Glass-Point-Plataform
+# Glass-Point
 
 Glass Point te ayuda a entender cómo juega tu equipo, combinar perfiles y tomar decisiones con criterio antes del partido.
-
+![GlassPoint.png](GlassPoint.png)
 ## Demo
 
 ## Funcionalidades principales
